@@ -1,4 +1,4 @@
-# Supabase Hosting Overview for the School Registration RESTful API
+## Supabase Hosting Overview for the School Registration RESTful API
 
 Supabase.com is a cloud-based hosting platform. The backend for the School Registration RESTful API is hosted on Supabase, using a schema named school.
 
@@ -10,13 +10,10 @@ Upon account creation, a default Postgres database is automatically provisioned.
 ## Supabase Project Structure
 Each Supabase account follows this hierarchy:
 
-Project
-
-Database (Postgres – default and only option on free tier)
-
-Schema (e.g., school)
-
-Tables
+-- Project
+  --- Database (Postgres – default and only option on free tier)
+      -- Schema (e.g., school)
+         -- Tables
 
 ## Connecting to Supabase via pgAdmin v4
 To connect to your Supabase database using pgAdmin v4, follow these steps:
@@ -24,12 +21,12 @@ To connect to your Supabase database using pgAdmin v4, follow these steps:
 1. Open pgAdmin and right-click on Servers, then select Register > Server.
 2. In the General tab, enter a descriptive name for the server (e.g., Supabase - School API).
 3. Switch to the Connection tab and fill in the details:
-     Host name/address: aws-0-us-east-1.pooler.supabase.com
+     1. Host name/address: aws-0-us-east-1.pooler.supabase.com
 
-     Port: 5432
+     2. Port: 5432
 
-     Maintenance database: postgres (usually pre-filled and grayed out)
+     3. Maintenance database: postgres (usually pre-filled and grayed out)
 
-     Username: postgres.wptkqzntfvigjntwbpyk
+     4. Username: postgres.wptkqzntfvigjntwbpyk
 
 **Note:** The full connection string and credentials can be found in the "Connect" section of your Supabase project dashboard. Make sure to choose the appropriate connection string based on your network (IPv4 or IPv6).
