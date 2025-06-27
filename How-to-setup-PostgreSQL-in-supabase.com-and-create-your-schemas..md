@@ -1,6 +1,6 @@
 ## Supabase Hosting Overview for the School Registration RESTful API
 
-Supabase.com is a cloud-based hosting platform. The backend for the School Registration RESTful API is hosted on Supabase, using a schema named school.
+Supabase.com is a cloud-based hosting platform. The backend (PostgreSQL) for the School Registration RESTful API is hosted on Supabase, using a schema named school.
 
 ## Account Setup
 Before proceeding with hosting, you must create a user account on Supabase.
